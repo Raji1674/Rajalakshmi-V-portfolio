@@ -12,7 +12,11 @@ export default function Hero() {
         <div className="mx-auto max-w-3xl text-center animate-enter">
           <span className="inline-block rounded-full border px-3 py-1 text-xs text-muted-foreground">Ambasamudram, Tirunelveli · Tamil Nadu</span>
           <h1 className="mt-6 font-heading text-4xl font-semibold tracking-tight md:text-5xl">
+<<<<<<< HEAD
             Rajalakshmi V — Portfolio and Projects
+=======
+            Rajalakshmi V — Portfolio
+>>>>>>> 1ccc3324c25ba0f9018ea13de4489e2a0eb01e83
           </h1>
           <p className="mt-4 text-lg text-muted-foreground">
             Python Trainer · BE CSE (Hons.) · Machine Learning · Data Science · AI
